@@ -1,0 +1,77 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 800px;
+    margin: auto;
+}
+
+.article {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+button {
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 8px 16px;
+    border: none;
+    transition: background-color 0.3s;
+}
+
+#searchBtn {
+    background-color: #007bff;
+    color: white;
+}
+
+#searchBtn:hover {
+    background-color: #0056b3;
+}
+
+.delete-all-btn {
+    background-color: #dc3545;
+    color: white;
+    margin-left: 10px;
+}
+
+.delete-all-btn:hover {
+    background-color: #c82333;
+}
+
+.save-btn {
+    background-color: #28a745;
+    color: white;
+    margin-right: 10px;
+}
+
+.save-btn:hover {
+    background-color: #218838;
+}
+
+.delete-btn {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.delete-btn:hover {
+    background-color: #e0a800;
+}
+
+.button-group {
+    margin-top: 10px;
+}
+
+.search-header {
+    margin-bottom: 20px;
+}
+
+#searchInput {
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    margin-right: 10px;
+}
